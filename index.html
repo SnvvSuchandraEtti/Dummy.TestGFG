@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="GFG Study Vault — cross-platform browser index for 36 GeeksforGeeks DSA solutions in C++, Python, and Java, including folders with colon names that cannot be checked out on Windows.">
+  <title>GFG Study Vault — Practice Archive</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">G</span>
+        <div>
+          <h1>GFG Study Vault</h1>
+          <p class="sub" id="sub-line">36 GeeksforGeeks practice solutions</p>
+        </div>
+      </div>
+      <div class="header-actions">
+        <span class="pill-count" id="solved-badge">0 / 36 reviewed</span>
+        <button type="button" id="theme-toggle" class="icon-btn" aria-label="Toggle dark mode" title="Toggle theme">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <section class="toolbar" aria-label="Filters and summary">
+    <div class="toolbar-inner">
+      <div class="summary-row" id="summary-row"></div>
+      <div class="filter-row">
+        <input id="search-input" type="search" placeholder="Search problem title, language, or code (/)" aria-label="Search problems">
+        <select id="lang-filter" aria-label="Filter by language"></select>
+        <div class="chip-row" id="diff-chips" role="tablist" aria-label="Filter by difficulty"></div>
+      </div>
+    </div>
+  </section>
+
+  <main class="container">
+    <p class="note-banner">
+      <strong>Windows note:</strong> The original <code>Difficulty: Basic/</code>, <code>Easy/</code>, <code>Medium/</code>, and <code>Hard/</code> folders are preserved untouched on GitHub. Because colons are invalid in Windows paths, this offline vault lets you browse and copy all 36 solutions on any OS.
+    </p>
+
+    <div class="grid" id="card-grid"></div>
+  </main>
+
+  <div class="modal-backdrop" id="modal-backdrop" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="modal-head">
+        <div>
+          <span id="modal-diff" class="badge"></span>
+          <h2 id="modal-title"></h2>
+          <p id="modal-path" class="mono-muted"></p>
+        </div>
+        <button type="button" id="modal-close" class="icon-btn" aria-label="Close solution modal">×</button>
+      </div>
+      <p id="modal-statement" class="statement"></p>
+      <div class="code-box">
+        <div class="code-bar">
+          <span id="modal-lang"></span>
+          <div class="code-btns">
+            <button type="button" id="modal-review" class="code-btn"></button>
+            <button type="button" id="modal-copy" class="code-btn">Copy code</button>
+          </div>
+        </div>
+        <pre><code id="modal-code"></code></pre>
+      </div>
+      <div class="modal-foot">
+        <button type="button" id="modal-prev" class="btn">← Previous</button>
+        <a id="modal-link" class="btn" href="#" target="_blank" rel="noreferrer">Open on GfG ↗</a>
+        <button type="button" id="modal-next" class="btn">Next →</button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <p>Original repository contents remain intact under Git tag <code>original-before-upgrade</code>. Counts and code snapshots are extracted directly from the repository Git tree.</p>
+  </footer>
+
+  <script src="problems.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
