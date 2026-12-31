@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="screenshots/hero-banner.svg" alt="GFG Study Vault — DSA Solutions Explorer" width="100%" />
+</p>
+
 # GFG Study Vault (`Dummy.TestGFG`)
 
 A cross-platform searchable explorer for 36 GeeksforGeeks practice solutions across C++, Python, and Java — keeping every original `Difficulty: *` folder completely intact.
